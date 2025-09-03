@@ -24,10 +24,10 @@ User Features ───────────────────┐│
         │                        ││         │
         ▼                        ││         ▼
 ┌─────────────────┐               ││  ┌─────────────────┐
-│   Cohort MLP    │               ││  │  Gate Network   │
-│ Linear → ReLU → │               ││  │ Linear+Sigmoid  │
-│ Dropout→Linear→ │               ││  └─────────────────┘
-│      ReLU       │               ││         │
+│                 │               ││  │  Gate Network   │
+│   Cohort MLP    │               ││  │ Linear+Sigmoid  │
+│                 │               ││  └─────────────────┘
+│                 │               ││         │
 └─────────────────┘               ││         ▼ k [B, 1]
         │                         ││         │
         ▼ Cohort_emb              ││         │
